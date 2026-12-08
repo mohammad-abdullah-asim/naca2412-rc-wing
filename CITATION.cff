@@ -6,7 +6,8 @@ authors:
   - family-names: "Asim"
     given-names: "Mohammad Abdullah"
 version: 1.0.0
-date-released: 2026-12-09
+doi: 10.5281/zenodo.24987155
+date-released: 2026-12-08
 license: CC-BY-4.0
 repository-code: "https://github.com/mohammad-abdullah-asim/naca2412-rc-wing"
 abstract: >-
