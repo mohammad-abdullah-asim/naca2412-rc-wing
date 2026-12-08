@@ -1,6 +1,7 @@
 # NACA 2412 RC Wing: Open-Source CAD with Internal Structure
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24987155.svg)](https://doi.org/10.5281/zenodo.24987155)
 
 A SolidWorks model of a built-up RC wing using the **NACA 2412** airfoil, **built and flown at DBFC 2026 (GIKI, Pakistan)**. The internal structure is modelled, not just the outer shape: ribs, the carbon spar tube, shear webs, aft spar, D-box, root-bay sheeting, flaps and ailerons with hinge strips, servo bays, wire routing and the root joint. Laser-cut rib files, printable 1:1 rib templates and drawings are included.
 
@@ -108,7 +109,7 @@ naca2412-rc-wing/
 
 ## How to cite
 
-If you use or adapt this design, please credit it. Use the **"Cite this repository"** button on GitHub.
+If you use or adapt this design, please credit it. Use the **"Cite this repository"** button on GitHub, or cite the DOI [10.5281/zenodo.24987155](https://doi.org/10.5281/zenodo.24987155), which always points to the latest version.
 
 ## License
 
