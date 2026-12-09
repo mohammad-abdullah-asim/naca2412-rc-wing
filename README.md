@@ -119,4 +119,4 @@ This work is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/
 
 - **Author:** Mohammad Abdullah Asim, Islamabad, Pakistan
 - **Airfoil:** NACA 2412, from the NACA four-digit series. Coordinates from Airfoil Tools.
-- **Acknowledgement:** design calculations and modelling guidance were worked out with the help of Claude, an AI assistant made by Anthropic. All modelling was done by the author.
+- **Acknowledgement:** design calculations and modelling done by the author.
