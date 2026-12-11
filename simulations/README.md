@@ -34,7 +34,7 @@ The wing geometry was taken from the SolidWorks model, not typed in from memory.
 
 ![NACA 2412 polars](images/airfoil-polars.png)
 
-**Settings:** XFoil batch analysis with 159 points and free transition. Ncrit was 9, the usual value for a smooth model in calm air. Angle of attack went from −10° to 20° in 0.5° steps, at 12 Reynolds numbers from 30k to 3M. The same was done for the **NACA 0009**, which is used for the plane's tail.
+**Settings:** XFoil batch analysis with 159 points and free transition. Ncrit was 9, the usual value for a smooth model in calm air. Angle of attack went from −10° to 20° in 0.5° steps, at 12 Reynolds numbers from 30k to 3M. 
 
 | Re | Cl max | at α | Cd min | best L/D | at α | zero-lift α | lift slope (/°) |
 |---|---|---|---|---|---|---|---|
