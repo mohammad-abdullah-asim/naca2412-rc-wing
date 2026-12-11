@@ -9,6 +9,8 @@ The wing geometry was taken from the SolidWorks model, not typed in from memory.
 
 ![The wing in XFLR5, with the lift along the span drawn in green](images/xflr5-wing.jpg)
 
+Simulations were set up and run with help from an AI assistant.
+
 ## Results at a glance
 
 | What | Result |
