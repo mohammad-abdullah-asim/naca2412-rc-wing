@@ -60,6 +60,17 @@ It was designed for the **2026 rules of DBFC** (an RC aircraft design-build-fly 
 |---|---|
 | ![Root joint](images/root-joint.png) | ![Servo bay](images/servo-bay.png) |
 
+## Simulations
+
+The `simulations/` folder has aerodynamic simulations of this wing, made in XFLR5 (a free airfoil and wing analysis program for model aircraft). It holds NACA 2412 airfoil polars at RC Reynolds numbers, and a 3D analysis of the wing that shows its lift, its drag and where it stalls first.
+
+- The airfoil's maximum lift coefficient stays at about 1.3 across the RC speed range. Its best lift-to-drag ratio is about 62 at Reynolds number 160,000.
+- The whole wing's lift slope is 0.081 per degree. It reaches its first stall about 365 mm from the centreline, just inboard of the ailerons.
+
+All the plots, settings and limits, and the XFLR5 project file, are in [simulations/README.md](simulations/README.md). Simulations of the whole plane, with tail and fuselage, are in the [naca2412-rc-plane](https://github.com/mohammad-abdullah-asim/naca2412-rc-plane) project.
+
+![Where the wing stalls first](simulations/images/span-loading.png)
+
 ## Not included
 
 - **Joiner, fuselage and centre section** (not modelled)
@@ -76,6 +87,7 @@ naca2412-rc-wing/
 ├── rib-templates/               DXF outlines for laser cutting, plus printable 1:1 PDF templates
 ├── drawings/                    PDF drawings with key dimensions
 ├── images/                      renders
+├── simulations/                 XFLR5 project, airfoil polars and wing analysis (see its README)
 ├── naca2412-wing-preview.stl    3D preview (click it on GitHub to rotate the model)
 ├── CITATION.cff
 ├── LICENSE.md

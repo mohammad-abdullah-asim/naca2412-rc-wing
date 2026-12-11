@@ -5,9 +5,9 @@ type: dataset
 authors:
   - family-names: "Asim"
     given-names: "Mohammad Abdullah"
-version: 1.0.0
+version: 1.1.0
 doi: 10.5281/zenodo.24987155
-date-released: 2026-12-08
+date-released: 2026-12-11
 license: CC-BY-4.0
 repository-code: "https://github.com/mohammad-abdullah-asim/naca2412-rc-wing"
 abstract: >-
@@ -16,7 +16,8 @@ abstract: >-
   structure is modelled: ribs, the 16 mm carbon spar tube, shear webs, aft
   spar, D-box, root-bay sheeting, flaps and ailerons with hinge strips, servo
   bays, wire routing and the root joint. Includes a STEP file, laser-cut rib
-  outlines, printable 1:1 templates and drawings.
+  outlines, printable 1:1 templates and drawings, and XFLR5 aerodynamic
+  simulations of the airfoil and wing.
 keywords:
   - RC aircraft
   - wing design
@@ -24,3 +25,5 @@ keywords:
   - airfoil
   - CAD
   - SolidWorks
+  - XFLR5
+  - aerodynamics
