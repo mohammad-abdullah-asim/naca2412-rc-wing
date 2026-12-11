@@ -1,7 +1,7 @@
 {
   "title": "NACA 2412 RC Wing: Open-Source CAD with Internal Structure",
   "upload_type": "other",
-  "description": "<p>A SolidWorks model of a built-up RC wing (1.96 m span, two 940 mm panels) using the NACA 2412 airfoil, with its internal structure modelled: 14 ribs per panel, a 16 mm carbon spar tube with shear webs on each side, an aft spar, a 1 mm D-box, root-bay sheeting, flaps and ailerons with hinge strips, servo bays, wire routing and the root joint (doubler, bolt pad, pin block and joiner stop). The joiner and the root-joint hardware are not modelled.</p><p>Includes native SolidWorks files, a STEP file for other CAD programs, DXF rib outlines for laser cutting, printable 1:1 rib templates and PDF drawings. Designed for the 2026 DBFC competition rules (GIKI, Pakistan). Built and flown at DBFC 2026.</p><p>Version 1.1.0 adds aerodynamic simulations made in XFLR5: NACA 2412 and NACA 0009 airfoil polars at Reynolds numbers from 30,000 to 3,000,000, and a 3D vortex-lattice analysis of the wing (lift curve, drag polar, span loading and where it stalls first), with the XFLR5 project file, data and plots.</p>",
+  "description": "<p>A SolidWorks model of a built-up RC wing (1.96 m span, two 940 mm panels) using the NACA 2412 airfoil, with its internal structure modelled: 14 ribs per panel, a 16 mm carbon spar tube with shear webs on each side, an aft spar, a 1 mm D-box, root-bay sheeting, flaps and ailerons with hinge strips, servo bays, wire routing and the root joint (doubler, bolt pad, pin block and joiner stop). The joiner and the root-joint hardware are not modelled.</p><p>Includes native SolidWorks files, a STEP file for other CAD programs, DXF rib outlines for laser cutting, printable 1:1 rib templates and PDF drawings. Designed for the 2026 DBFC competition rules (GIKI, Pakistan). Built and flown at DBFC 2026.</p><p>Version 1.1.0 adds aerodynamic simulations made in XFLR5: NACA 2412 airfoil polars at Reynolds numbers from 30,000 to 3,000,000, and a 3D vortex-lattice analysis of the wing (lift curve, drag polar, span loading and where it stalls first), with the XFLR5 project file, data and plots.</p><p>Version 1.1.1 moves the NACA 0009 tail-airfoil polars to the plane project, where they are used.</p>",
   "creators": [
     {
       "name": "Asim, Mohammad Abdullah"
@@ -18,6 +18,6 @@
     "XFLR5",
     "aerodynamics"
   ],
-  "version": "1.1.0",
+  "version": "1.1.1",
   "language": "eng"
 }
