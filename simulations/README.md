@@ -89,9 +89,9 @@ The chart above shows the lift along one half of the wing.
 
 | File | What it is |
 |---|---|
-| `naca2412-wing.xfl` | The XFLR5 project: both airfoils, all 24 polars, and the wing with its analysis and operating points. Open it in XFLR5 v6.62 or newer. |
+| `naca2412-wing.xfl` | The XFLR5 project: the NACA 2412 airfoil, its 12 polars, and the wing with its analysis and operating points. Open it in XFLR5 v6.62 or newer. |
 | `naca2412-wing-only.xml` | The wing definition in XFLR5's XML format (Plane → Import plane from XML) |
-| `polars/` | All 24 airfoil polars as text: NACA 2412 and NACA 0009, at Re 30k to 3M |
+| `polars/` | The 12 NACA 2412 airfoil polars as text, at Re 30k to 3M |
 | `wing-only_polar_T1_12ms.txt` | Wing polar at a fixed speed of 12 m/s: CL, CD (induced and profile) and Cm against α |
 | `wing-only_oppoint_alpha*.txt` | Lift and drag along the span at 4.5° (cruise) and 13.5° (near stall) |
 | `analyse_wing.py` | The Python script that reads these files, works out the numbers above and draws the plots (`python analyse_wing.py`) |
